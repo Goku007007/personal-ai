@@ -1,0 +1,20 @@
+# Core server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+websockets==14.1
+
+# LLM framework
+langchain==0.3.13
+langchain-ollama==0.3.0
+langgraph==0.2.60
+
+# Memory (vector store)
+chromadb==0.5.23
+
+# Tools
+duckduckgo-search==7.2.1
+httpx==0.28.1
+
+# Observability (optional)
+arize-phoenix==13.11.0
+openinference-instrumentation-langchain==0.1.61

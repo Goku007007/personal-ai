@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jarvis — Personal AI Assistant</title>
+    <meta name="description" content="A local, multi-agent personal AI assistant">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header id="header">
+            <div class="header-left">
+                <h1>Your Personal AI Assistant</h1>
+            </div>
+            <div class="header-right">
+                <div class="status-dot" id="statusDot"></div>
+                <span class="status-text" id="statusText">Ready</span>
+            </div>
+        </header>
+
+        <!-- Chat Messages -->
+        <main id="chatContainer">
+            <div id="messages">
+                <div class="welcome-message">
+                    <h2>Jarvis</h2>
+                    <div class="quick-actions">
+                        <button class="quick-btn" onclick="sendQuick('What time is it?')">What time is it?</button>
+                        <button class="quick-btn" onclick="sendQuick('Search for the latest AI news')">AI News</button>
+                        <button class="quick-btn" onclick="sendQuick('Write a Python hello world')">Hello World</button>
+                        <button class="quick-btn"
+                            onclick="sendQuick('What is the weather in New York?')">Weather</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Input -->
+        <footer id="composer">
+            <div class="input-wrapper">
+                <textarea id="messageInput" placeholder="Ask Jarvis anything..." rows="1" autofocus></textarea>
+                <button id="sendBtn" onclick="sendMessage()" title="Send">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 9L11 13" />
+                    </svg>
+                </button>
+            </div>
+            <p class="footer-note">Jarvis runs 100% locally with Ollama • No data leaves your machine</p>
+        </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+
+</html>
